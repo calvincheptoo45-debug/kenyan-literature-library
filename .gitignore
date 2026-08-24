@@ -5,7 +5,9 @@ dist/
 !.env.example
 .DS_Store
 .idea/
+.idea
 .vscode/
+.vscode
 .bash_profile
 .bashrc
 .gitconfig
