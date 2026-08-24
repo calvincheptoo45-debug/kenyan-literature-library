@@ -1,0 +1,223 @@
+:root {
+  --primary: #8b4513; /* Warm literary wood brown */
+  --accent: #006400; /* Vibrant Kenyan forest green */
+  --bg-dark: #121212;
+  --surface: #1e1e1e;
+  --text-light: #e0e0e0;
+  --text-muted: #a0a0a0;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2.5rem;
+  background-color: var(--surface);
+  border-bottom: 3px solid var(--accent);
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.hero-section {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: linear-gradient(135deg, #1f1203 0%, #051405 100%);
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  color: #ffffff;
+  margin: 0 0 0.8rem 0;
+}
+
+.hero-section p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+}
+
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.search-form input {
+  flex-grow: 1;
+  padding: 0.9rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: var(--surface);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.search-form button {
+  padding: 0.9rem 1.8rem;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-form button:hover {
+  background-color: #008000;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.book-card {
+  background-color: var(--surface);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #2d2d2d;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.book-cover {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background-color: #0b0b0b;
+  padding: 1rem 0;
+}
+
+.book-info {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.book-info h3 {
+  margin: 0 0 0.6rem 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.book-author {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0 0 0.75rem 0;
+}
+
+.book-year {
+  color: #777;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.view-btn {
+  margin-top: auto;
+  text-align: center;
+  background-color: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.view-btn:hover {
+  background-color: #a0522d;
+}
+
+.details-container {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.back-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.details-layout {
+  background-color: var(--surface);
+  padding: 3rem;
+  border-radius: 12px;
+  border-top: 5px solid var(--accent);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.description-block h3 {
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.5rem;
+  color: #fff;
+}
+
+.description-block p {
+  line-height: 1.7;
+  color: #ccc;
+}
+
+.cover-wrap {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.details-large-cover {
+  max-width: 280px;
+  border-radius: 6px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+.loader {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin: 5rem 0;
+}
